@@ -1,0 +1,210 @@
+{
+ "scenes": 2000,
+ "wrong_part": 0,
+ "table": {
+  "good": {
+   "good": 795,
+   "short": 0,
+   "flash": 3,
+   "stem": 0,
+   "dent": 0,
+   "refused": 0
+  },
+  "short": {
+   "good": 19,
+   "short": 268,
+   "flash": 0,
+   "stem": 0,
+   "dent": 2,
+   "refused": 0
+  },
+  "flash": {
+   "good": 25,
+   "short": 0,
+   "flash": 292,
+   "stem": 0,
+   "dent": 0,
+   "refused": 0
+  },
+  "stem": {
+   "good": 0,
+   "short": 0,
+   "flash": 0,
+   "stem": 301,
+   "dent": 0,
+   "refused": 0
+  },
+  "dent": {
+   "good": 18,
+   "short": 1,
+   "flash": 0,
+   "stem": 0,
+   "dent": 276,
+   "refused": 0
+  }
+ },
+ "place": [
+  0.19,
+  0.86,
+  3.65
+ ],
+ "turn": [
+  0.01,
+  0.11,
+  0.72
+ ],
+ "curve": {
+  "short": [
+   {
+    "low": 15.0,
+    "high": 25.2,
+    "n": 49,
+    "caught": 0.673
+   },
+   {
+    "low": 25.2,
+    "high": 34.7,
+    "n": 48,
+    "caught": 0.938
+   },
+   {
+    "low": 34.8,
+    "high": 43.0,
+    "n": 48,
+    "caught": 1.0
+   },
+   {
+    "low": 43.4,
+    "high": 52.4,
+    "n": 48,
+    "caught": 1.0
+   },
+   {
+    "low": 53.0,
+    "high": 62.0,
+    "n": 48,
+    "caught": 1.0
+   },
+   {
+    "low": 62.2,
+    "high": 69.6,
+    "n": 48,
+    "caught": 1.0
+   }
+  ],
+  "flash": [
+   {
+    "low": 6.0,
+    "high": 9.0,
+    "n": 53,
+    "caught": 0.528
+   },
+   {
+    "low": 9.2,
+    "high": 12.4,
+    "n": 53,
+    "caught": 1.0
+   },
+   {
+    "low": 12.5,
+    "high": 15.5,
+    "n": 53,
+    "caught": 1.0
+   },
+   {
+    "low": 15.5,
+    "high": 18.5,
+    "n": 53,
+    "caught": 1.0
+   },
+   {
+    "low": 18.6,
+    "high": 21.6,
+    "n": 53,
+    "caught": 1.0
+   },
+   {
+    "low": 21.6,
+    "high": 25.0,
+    "n": 52,
+    "caught": 1.0
+   }
+  ],
+  "stem": [
+   {
+    "low": 12.1,
+    "high": 19.5,
+    "n": 51,
+    "caught": 1.0
+   },
+   {
+    "low": 19.5,
+    "high": 26.0,
+    "n": 50,
+    "caught": 1.0
+   },
+   {
+    "low": 26.4,
+    "high": 34.8,
+    "n": 50,
+    "caught": 1.0
+   },
+   {
+    "low": 34.9,
+    "high": 42.7,
+    "n": 50,
+    "caught": 1.0
+   },
+   {
+    "low": 42.8,
+    "high": 50.0,
+    "n": 50,
+    "caught": 1.0
+   },
+   {
+    "low": 50.1,
+    "high": 60.0,
+    "n": 50,
+    "caught": 1.0
+   }
+  ],
+  "dent": [
+   {
+    "low": 3.0,
+    "high": 4.3,
+    "n": 50,
+    "caught": 0.64
+   },
+   {
+    "low": 4.3,
+    "high": 5.7,
+    "n": 49,
+    "caught": 1.0
+   },
+   {
+    "low": 5.8,
+    "high": 7.2,
+    "n": 49,
+    "caught": 1.0
+   },
+   {
+    "low": 7.2,
+    "high": 8.8,
+    "n": 49,
+    "caught": 1.0
+   },
+   {
+    "low": 8.8,
+    "high": 10.5,
+    "n": 49,
+    "caught": 1.0
+   },
+   {
+    "low": 10.5,
+    "high": 11.9,
+    "n": 49,
+    "caught": 1.0
+   }
+  ]
+ }
+}

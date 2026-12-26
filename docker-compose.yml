@@ -1,0 +1,5 @@
+services:
+  mouldline:
+    build: .
+    ports: ["8520:8520"]
+    restart: unless-stopped
